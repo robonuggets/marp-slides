@@ -10,23 +10,24 @@ The 22 example decks are the secret sauce. Instead of just knowing the building 
 
 ## Quick start
 
-### 1. Install the skill
+### Option A — Plugin marketplace (recommended)
+
+```bash
+claude plugin install robonuggets/marp-slides
+```
+
+The skill is installed globally and ready to use.
+
+### Option B — Manual install
 
 ```bash
 git clone https://github.com/robonuggets/marp-slides
-```
-
-### 2. Add it to Claude Code
-
-Point Claude Code at the skill folder:
-
-```bash
 claude --add-dir ./marp-slides
 ```
 
-Or add it manually to your project's `.claude/skills/` directory.
+Or copy `SKILL.md` into your project's `.claude/skills/` directory.
 
-### 3. Install the VS Code extension
+### Install the VS Code extension
 
 Install **Marp for VS Code** and enable these settings:
 
@@ -37,7 +38,7 @@ Install **Marp for VS Code** and enable these settings:
 }
 ```
 
-### 4. Ask for a presentation
+### Ask for a presentation
 
 ```
 Create a MARP presentation reviewing my Q1 sales data. Dark theme, include stat cards and a bar chart.
@@ -55,8 +56,13 @@ Build a fitness dashboard presentation from this CSV data.
 
 ```
 marp-slides/
-├── SKILL.md              # The skill — rules, components, design system
-└── examples/             # 22 curated reference decks
+├── .claude-plugin/
+│   └── plugin.json           # Plugin marketplace manifest
+├── skills/
+│   └── marp-slides/
+│       └── SKILL.md          # Skill (auto-loaded when installed via marketplace)
+├── SKILL.md                  # The skill — for manual installs (unchanged)
+└── examples/                 # 22 curated reference decks
     ├── marp_facebook-ads.md    # Data dashboard with SVG charts
     ├── marp_coffee.md          # Editorial lifestyle deck
     ├── marp_fitness.md         # Health tracking dashboard
