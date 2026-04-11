@@ -12,11 +12,19 @@ The 22 example decks are the secret sauce. Instead of just knowing the building 
 
 ### 1. Install the skill
 
+**Via Claude Code plugin marketplace (recommended):**
+
+```bash
+claude plugin install robonuggets/marp-slides
+```
+
+**Manual install:**
+
 ```bash
 git clone https://github.com/robonuggets/marp-slides
 ```
 
-### 2. Add it to Claude Code
+### 2. Add it to Claude Code (manual install only)
 
 Point Claude Code at the skill folder:
 
@@ -55,8 +63,13 @@ Build a fitness dashboard presentation from this CSV data.
 
 ```
 marp-slides/
-├── SKILL.md              # The skill — rules, components, design system
-└── examples/             # 22 curated reference decks
+├── .claude-plugin/
+│   └── plugin.json           # Plugin marketplace manifest
+├── skills/
+│   └── marp-slides/
+│       └── SKILL.md          # Skill (auto-loaded when installed via marketplace)
+├── SKILL.md                  # Same skill — for manual installs
+└── examples/                 # 22 curated reference decks
     ├── marp_facebook-ads.md    # Data dashboard with SVG charts
     ├── marp_coffee.md          # Editorial lifestyle deck
     ├── marp_fitness.md         # Health tracking dashboard

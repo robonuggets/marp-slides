@@ -1,0 +1,20 @@
+{
+  "name": "marp-slides",
+  "description": "Create beautiful MARP presentations with SVG charts, dashboard components, dark/light themes, and 22 curated example decks.",
+  "version": "1.0.0",
+  "author": {
+    "name": "robonuggets",
+    "url": "https://github.com/robonuggets"
+  },
+  "homepage": "https://github.com/robonuggets/marp-slides",
+  "repository": "https://github.com/robonuggets/marp-slides",
+  "license": "MIT",
+  "keywords": [
+    "presentations",
+    "marp",
+    "slides",
+    "charts",
+    "design",
+    "markdown"
+  ]
+}
